@@ -1,0 +1,11 @@
+fecha,producto,categoria,cantidad,precio_unitario,vendedor
+2026-01-05,Notebook,Electrónica,2,850.00,Ana García
+2026-01-07,Mouse,Electrónica,5,25.00,Carlos López
+2026-01-10,Silla Gamer,Muebles,1,320.00,Ana García
+2026-01-12,Teclado,Electrónica,3,45.00,María Torres
+2026-01-15,Monitor,Electrónica,2,430.00,Carlos López
+2026-01-18,Escritorio,Muebles,1,280.00,María Torres
+2026-01-20,Auriculares,Electrónica,4,60.00,Ana García
+2026-01-22,Notebook,Electrónica,1,850.00,Carlos López
+2026-01-25,Webcam,Electrónica,3,75.00,María Torres
+2026-01-28,Silla Gamer,Muebles,2,320.00,Ana García
